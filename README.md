@@ -49,8 +49,8 @@ Hi, I'm **Anupam Raj**. I'm a passionate Full-Stack Developer creating scalable,
 
 <div align="left" style="display: inline-block;">
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#1](https://github.com/anupamraj176/anupamraj176/issues/1) in [anupamraj176/anupamraj176](https://github.com/anupamraj176/anupamraj176)
-2. ❗ Opened issue [#1](https://github.com/anupamraj176/anupamraj176/issues/1) in [anupamraj176/anupamraj176](https://github.com/anupamraj176/anupamraj176)
+1. 🎉 Merged PR [#1](https://github.com/Ayushivam22/Minor-project/pull/1) in [Ayushivam22/Minor-project](https://github.com/Ayushivam22/Minor-project)
+2. 💪 Opened PR [#1](https://github.com/Ayushivam22/Minor-project/pull/1) in [Ayushivam22/Minor-project](https://github.com/Ayushivam22/Minor-project)
 <!--END_SECTION:activity-->
 </div>
 
