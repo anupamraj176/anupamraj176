@@ -49,8 +49,8 @@ Hi, I'm **Anupam Raj**. I'm a passionate Full-Stack Developer creating scalable,
 
 <div align="left" style="display: inline-block;">
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Ayushivam22/Minor-project/pull/1) in [Ayushivam22/Minor-project](https://github.com/Ayushivam22/Minor-project)
-2. 💪 Opened PR [#1](https://github.com/Ayushivam22/Minor-project/pull/1) in [Ayushivam22/Minor-project](https://github.com/Ayushivam22/Minor-project)
+1. 🎉 Merged PR [#1](https://github.com/Ayushivam22/Coding-platform-combined/pull/1) in [Ayushivam22/Coding-platform-combined](https://github.com/Ayushivam22/Coding-platform-combined)
+2. 💪 Opened PR [#1](https://github.com/Ayushivam22/Coding-platform-combined/pull/1) in [Ayushivam22/Coding-platform-combined](https://github.com/Ayushivam22/Coding-platform-combined)
 <!--END_SECTION:activity-->
 </div>
 
